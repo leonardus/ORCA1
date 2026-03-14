@@ -1,0 +1,17 @@
+GEO:
+	-- [[ Header ]] --
+	0x00  char[4] identifier : "AGEO"
+	0x04  bool    isSkinned
+
+	-- [[ Model data ]] --
+	0x05  u16     num_indices
+	0x07  u16     num_vertices
+	0x09  u16[]   indices
+	Vtx[]         vertices
+
+Vtx:
+	f32[3]  normal
+	f32[3]  pos
+	f32[2]  uv
+	f32[3]  isSkinned ? weights
+	u8[4]   isSkinned ? joints

@@ -1,0 +1,12 @@
+CLIP:
+	-- [[ Header ]] --
+	0x00  char[6]  identifier : "AACLIP"
+	0x06  u8       num_joints
+	0x07  u16      num_samples
+	0x09  f32      sample_interval
+	0x0d  Sample[] samples
+
+Sample:
+	JointTx * num_joints
+
+JointTx: Mtx3x4

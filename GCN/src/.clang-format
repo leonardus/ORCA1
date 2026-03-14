@@ -1,0 +1,11 @@
+﻿---
+BasedOnStyle: LLVM
+ColumnLimit: '120'
+SortIncludes: 'false'
+Standard: Cpp03
+IndentWidth: '4'
+PointerAlignment: 'Left'
+TabWidth: '4'
+UseTab: ForIndentation
+
+...
